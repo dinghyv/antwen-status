@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.80%",
     "time": 3153,
-    "timeDay": 576,
+    "timeDay": 0,
     "timeWeek": 1559,
-    "timeMonth": 3121,
+    "timeMonth": 2974,
     "timeYear": 3153,
     "dailyMinutesDown": {
       "2026-06-23": 172,
@@ -37,9 +37,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.82%",
     "time": 1087,
-    "timeDay": 1830,
+    "timeDay": 0,
     "timeWeek": 1302,
-    "timeMonth": 1262,
+    "timeMonth": 1261,
     "timeYear": 1087,
     "dailyMinutesDown": {
       "2026-06-23": 167,
@@ -56,17 +56,17 @@
     "url": "https://cpa.antwen.cn",
     "icon": "https://icons.duckduckgo.com/ip3/cpa.antwen.cn.ico",
     "slug": "cpa",
-    "status": "down",
-    "uptime": "72.65%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.61%",
-    "uptimeYear": "72.65%",
-    "time": 1810,
-    "timeDay": 3252,
-    "timeWeek": 2809,
-    "timeMonth": 2863,
-    "timeYear": 1810,
+    "status": "up",
+    "uptime": "72.42%",
+    "uptimeDay": "46.08%",
+    "uptimeWeek": "92.30%",
+    "uptimeMonth": "93.84%",
+    "uptimeYear": "72.42%",
+    "time": 1818,
+    "timeDay": 3663,
+    "timeWeek": 2823,
+    "timeMonth": 2884,
+    "timeYear": 1818,
     "dailyMinutesDown": {
       "2026-10-11": 1067,
       "2026-10-10": 1440,
@@ -126,7 +126,8 @@
       "2026-11-12": 472,
       "2026-11-20": 169,
       "2026-11-25": 649,
-      "2026-12-07": 0
+      "2026-12-08": 316,
+      "2026-12-07": 460
     }
   }
 ]
